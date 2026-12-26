@@ -1,0 +1,20 @@
+local set = {}
+set.name = "TiempoInfinito"
+set.setName = "TiempoInfinito"
+set.descriptionFilenameOverride = ""
+set.logicalName = "<TiempoInfinito>"
+set.logicalDestination = "<>"
+set.priority = 9000
+set.localDir = _currentDirectory .. "TiempoInfinito/"
+set.enableMode = "constant"
+set.version = "trunk"
+set.descriptionPriority = 0
+set.gameDataName = "TiempoInfinito Game Data"
+set.gameDataPriority = 0
+set.gameDataEnableMode = "constant"
+set.localDirIncludeBase = true
+set.localDirRecurse = false
+set.localDirIncludeOnly = nil
+set.localDirExclude = {}
+set.gameDataArchives = {}
+RegisterSetDescription(set)
